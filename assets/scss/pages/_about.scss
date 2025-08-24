@@ -1,0 +1,47 @@
+.about-banner {
+    margin-top: 105px;
+    margin-bottom: 40px;
+}
+
+@media (min-width: 992px) {
+    .about-banner {
+        margin-top: 196px;
+        margin-bottom: 120px;
+    }
+}
+
+.mt-30px {
+    margin-top: -30px;
+}
+
+.ms-60 {
+    margin-left: 60px;
+}
+
+.mt-50 {
+    margin-top: 50px;
+}
+
+.nav-link {
+    position: relative;
+}
+.nav-link.active {
+    color: #4a3830 !important;
+    font-weight: 600;
+    background-color: transparent;
+    border-bottom: none; /* 取消原本的底線 */
+}
+.nav-link:hover {
+    color: #886658;
+}
+.nav-link.active::after {
+    content: "";
+    position: absolute;
+    left: 50%;
+    bottom: 0; /* 線條貼齊底部 */
+    transform: translateX(-50%);
+    width: 50%; /* 線條寬度 = 文字的一半，可以依需求調整 */
+    height: 4px; /* 線條厚度 */
+    background-color: #4a3830;
+    border-radius: 2px; /* 線條圓角 */
+}

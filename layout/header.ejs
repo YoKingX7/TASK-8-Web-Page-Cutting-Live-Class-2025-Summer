@@ -1,0 +1,160 @@
+<nav class="navbar bg-white py-4 py-lg-5 fixed-top">
+    <div class="container position-relative">
+        <div class="d-flex align-items-center me-auto">
+            <a class="navbar-brand p-0 me-7" href="index.html">
+                <img src="/assets/images/logo.png" alt="logo" />
+            </a>
+            <form class="position-relative d-none d-lg-block">
+                <span
+                    class="material-icons-outlined align-bottom position-absolute top-50 start-0 translate-middle-y ps-4 text-neutral-60"
+                >
+                    search
+                </span>
+                <input
+                    type="search"
+                    class="form-control rounded-1 py-2 ps-10 navbar-lg-search"
+                    id="navbar-lg-search"
+                    placeholder="搜尋景點、地點或城市"
+                />
+            </form>
+        </div>
+
+        <div class="position-absolute z-1 start-0 end-0 px-4 bg-white">
+            <div class="collapse" id="collapseExample">
+                <div class="d-flex align-items-center">
+                    <form class="position-relative w-100">
+                        <span
+                            class="material-icons-outlined align-bottom position-absolute top-50 start-0 translate-middle-y ps-4 text-neutral-60"
+                        >
+                            search
+                        </span>
+                        <input
+                            type="search"
+                            class="form-control rounded-1 py-2 ps-10"
+                            id="exampleFormControlInput1"
+                            placeholder="搜尋景點、地點或城市"
+                        />
+                    </form>
+                    <button
+                        type="button"
+                        class="btn p-2 border-0"
+                        data-bs-toggle="collapse"
+                        data-bs-target="#collapseExample"
+                    >
+                        <span class="material-icons-outlined align-bottom">
+                            close
+                        </span>
+                    </button>
+                </div>
+            </div>
+        </div>
+        <button
+            type="button"
+            class="btn p-2 border-0 d-lg-none"
+            data-bs-toggle="collapse"
+            data-bs-target="#collapseExample"
+        >
+            <span class="material-icons-outlined align-bottom"> search </span>
+        </button>
+        <a href="#" class="btn border-0 py-2 me-lg-5">
+            <span class="position-relative">
+                <span
+                    class="position-absolute top-0 start-100 translate-middle badge rounded-circle bg-alert p-0 cart-tag"
+                >
+                    2
+                </span>
+                <span class="material-icons-outlined align-bottom">
+                    shopping_cart
+                </span>
+            </span>
+        </a>
+        <div class="d-lg-flex align-items-center d-none">
+            <a href="about.html">
+                <img
+                    src="/assets/images/avatar-1.png"
+                    alt="user-icon"
+                    style="width: 32px; height: 32px"
+                    class="my-1 me-2"
+                />
+            </a>
+            <a href="about.html">
+                <p class="fs-5 fw-bold text-primary-100 my-1">Jessica</p>
+            </a>
+        </div>
+        <button
+            class="btn border-0 p-2 d-lg-none"
+            type="button"
+            data-bs-toggle="offcanvas"
+            data-bs-target="#offcanvasNavbar"
+            aria-controls="offcanvasNavbar"
+            aria-label="Toggle navigation"
+        >
+            <span class="material-icons-outlined align-bottom"> menu </span>
+        </button>
+        <!-- 選單內容 -->
+        <div
+            class="offcanvas offcanvas-end"
+            tabindex="-1"
+            id="offcanvasNavbar"
+            aria-labelledby="offcanvasNavbarLabel"
+            style="width: 88%"
+        >
+            <div class="offcanvas-header">
+                <button
+                    type="button"
+                    class="btn-close p-6"
+                    data-bs-dismiss="offcanvas"
+                    aria-label="Close"
+                ></button>
+            </div>
+            <div class="offcanvas-body p-6">
+                <div class="pb-5 border-bottom border-neutral-40">
+                    <div class="d-flex">
+                        <img
+                            src="/assets/images/avatar-1.png"
+                            alt="user-icon"
+                            style="width: 32px; height: 32px"
+                            class="me-2 my-2"
+                        />
+
+                        <a href="about.html">
+                            <h5 class="fs-5 fw-bold text-primary">Jessica</h5>
+                            <p class="fs-5 text-neutral-80">
+                                jessica.yen@gamil.com
+                            </p>
+                        </a>
+                    </div>
+                </div>
+                <ul class="list-unstyled mt-5">
+                    <li class="text-neutral-80 py-4 fs-6">
+                        <a href="#"
+                            ><span
+                                class="material-icons-outlined align-bottom text-neutral-80 me-2"
+                            >
+                                article </span
+                            >訂單管理</a
+                        >
+                    </li>
+                    <li class="text-neutral-80 py-4 fs-6">
+                        <a href="#"
+                            ><span
+                                class="material-icons-outlined align-bottom text-neutral-80 me-2"
+                            >
+                                favorite_border </span
+                            >我的收藏</a
+                        >
+                    </li>
+                    <li class="text-neutral-80 py-4 fs-6">
+                        <a href="#"
+                            ><span
+                                class="material-icons-outlined align-bottom text-neutral-80 me-2"
+                            >
+                                settings </span
+                            >帳號設定</a
+                        >
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </div>
+</nav>
